@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Road Titans</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@400;500;600&family=Rajdhani:wght@600;700&family=Russo+One&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+
+<body class="page-bg" data-popup="login">
+  <header class="navbar">
+    <a class="brand" href="index.html">
+      <img src="images/logo.svg" alt="Road Titans logo">
+      <span>Road Titans</span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#services">Services</a>
+      <a href="store.html">Store</a>
+      <a href="workshops.html">Workshops</a>
+      <a href="workshop_register.html" data-popup="workshopReg">Register Workshop</a>
+      <a href="status.html" data-popup="track">Track Booking</a>
+      <a class="active" href="login.html" data-popup="login">Login</a>
+      <a class="nav-cta" href="register.html" data-popup="register">Get Started</a>
+    </nav>
+  </header>
+
+  <main class="auth-wrap">
+    <section class="auth-card">
+      <span class="eyebrow">Welcome back</span>
+      <h1>Login</h1>
+      <p class="muted">This form opens as a popup. If you closed it, open it again below.</p>
+      <button class="btn btn-primary full" type="button" data-popup="login">Open form</button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <img src="images/logo.svg" alt="Road Titans logo">
+          <span>Road Titans</span>
+        </a>
+        <p>Trusted bike, car and auto service, spare parts, roadside help and water wash. We connect vehicle owners with verified workshops near them.</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="workshops.html">Find Workshops</a></li>
+          <li><a href="booking.html" data-popup="booking">Book a Service</a></li>
+          <li><a href="status.html" data-popup="track">Track Booking</a></li>
+          <li><a href="workshop_register.html" data-popup="workshopReg">Register Workshop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="index.html#bike">Bike Services</a></li>
+          <li><a href="index.html#car">Car Services</a></li>
+          <li><a href="store.html?v=car">Car Spare Parts</a></li>
+          <li><a href="store.html?v=bike">Bike Spare Parts</a></li>
+          <li><a href="store.html?v=auto">Auto Spare Parts</a></li>
+          <li><a href="index.html#reviews">Customer Reviews</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Road Titans. Frontend demo.</p>
+  </footer>
+
+  <script src="js/modals.js?v=4"></script>
+  <script src="js/script.js?v=4"></script>
+</body>
+
+</html>
